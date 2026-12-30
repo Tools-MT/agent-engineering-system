@@ -1,0 +1,14 @@
+{
+  "name": "tools-mt",
+  "description": "Marketplace for the Agent Engineering System plugin.",
+  "owner": {
+    "name": "Tools MT"
+  },
+  "plugins": [
+    {
+      "name": "aes",
+      "source": "./",
+      "description": "Agent Engineering System: a coordinated method for building software with AI agents."
+    }
+  ]
+}

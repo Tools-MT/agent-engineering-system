@@ -1,0 +1,12 @@
+{
+  "name": "aes",
+  "version": "0.1.0",
+  "description": "Agent Engineering System: a coordinated method for building software with AI agents. Skills for planning, phased delivery and verification, plus review agents and compaction hooks.",
+  "author": {
+    "name": "Michel Trenkner",
+    "url": "https://michel-trenkner.de"
+  },
+  "homepage": "https://michel-trenkner.de",
+  "license": "MIT",
+  "keywords": ["method", "planning", "verification", "review", "project-memory"]
+}

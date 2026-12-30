@@ -1,0 +1,30 @@
+{
+  "description": "Two hooks around context compaction: instructions for the summary before it, and a freshly measured Git state after it. Described in hooks/README.md.",
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/before-compaction.mjs"],
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/after-compaction.mjs"],
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
